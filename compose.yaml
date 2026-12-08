@@ -1,0 +1,26 @@
+services:
+  office:
+    build: .
+    container_name: hermes-office
+    restart: unless-stopped
+    network_mode: host
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs: [/tmp]
+    environment:
+      OFFICE_HOST: 127.0.0.1
+      OFFICE_PORT: ${OFFICE_PORT:-8787}
+      OFFICE_TOKEN: ${OFFICE_TOKEN:?Generate a private office token}
+      OFFICE_DATA_DIR: /data
+      HERMES_HOME: /hermes
+      HERMES_API_URL: ${HERMES_API_URL:?Use the existing authenticated Hermes API}
+      HERMES_API_KEY: ${HERMES_API_KEY:-}
+      HERMES_GATEWAY_URL: ${HERMES_GATEWAY_URL:-}
+      HERMES_GATEWAY_TOKEN: ${HERMES_GATEWAY_TOKEN:-}
+    volumes:
+      - ${HERMES_HOME_PATH:?Set the actual Hermes home path}:/hermes:ro
+      - office_data:/data
+    user: '0:0'
+volumes:
+  office_data:

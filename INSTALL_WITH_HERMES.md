@@ -1,0 +1,7 @@
+# Prompt for Hermes Agent
+
+After the repository is published, replace `REPOSITORY_URL` and give this to the **Hermes Agent already running on your Hostinger Managed Apps server**:
+
+> Install Hermes Office alongside this existing Hermes Agent from `REPOSITORY_URL`. Work on the **host**, not inside the managed app container. First read the repository README and run `./doctor.sh` from a fresh clone. Determine this server's real Hermes home, container/network if any, authenticated API URL, profile keys, available TUI group gateway, port occupancy, and reverse proxy. Run `./install.sh` with explicit options if discovery is ambiguous. Do not replace or reconfigure Hermes, its managed container, its profiles, Telegram bots, ports 80/443, reverse proxy, firewall, or credentials. Keep the office bound to host loopback and its token private. Verify `/api/health`, authenticated session routing for every discovered profile, and meeting capability. Report the SSH tunnel command, local office URL, token file location, any unavailable integration, and any HTTPS proxy step still needed. Do not claim an HTTPS domain works until tested. Stop and explain if Docker, API access, permissions, or gateway authentication prevent a safe install.
+
+The prompt does **not** authorize the agent to modify the managed Hermes installation or publish credentials. The installer itself is read-only toward Hermes and creates only a separate Hermes Office deployment.

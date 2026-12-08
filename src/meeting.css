@@ -1,0 +1,14 @@
+.participant-option{display:flex;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid #ecece5;font-size:11px;font-weight:700;cursor:pointer}
+.participant-option input{accent-color:#2e4939}
+.participant-option .avatar-badge{height:26px;width:26px;font-size:10px;border-radius:6px}
+.participant-option small{margin-left:auto;color:#8d968d;font-size:10px;font-weight:500}
+.meeting-topic{display:flex;flex-direction:column;gap:8px;margin:23px 0 12px;font-size:11px;font-weight:800;color:#5b685e}
+.meeting-topic textarea{min-height:95px;resize:vertical;padding:11px;border:1px solid #dce0d8;border-radius:9px;background:#fff;color:#27372d;font-size:12px;line-height:1.5}
+.meeting-active-head{padding:15px 20px;border-bottom:1px solid #e8e8e1;display:flex;flex-direction:column;gap:5px}
+.meeting-active-head strong{font-size:13px;line-height:1.4}
+.meeting-active-head small{font-size:10px;color:#7e8b80}
+.meeting-active-head button{align-self:flex-start;margin-top:6px;border:0;background:#f7e8e2;color:#a0583e;border-radius:7px;padding:7px 10px;font-size:11px;font-weight:800}
+.meeting-messages{padding-top:16px}
+.activity-row{flex-wrap:wrap}
+.activity-row small{padding-inline-start:16px}
+.app[dir=rtl] .participant-option small{margin-left:0;margin-right:auto}
